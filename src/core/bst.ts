@@ -1,4 +1,4 @@
-import { OperationResult, OperationStep, SerializedBSTNode } from '../types/bst';
+import type { OperationResult, OperationStep, SerializedBSTNode } from '../types/bst';
 
 class TreeNode {
   value: number;
