@@ -1,75 +1,28 @@
 # React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Visualizador de Árbol Binario de Búsqueda (BST)
 
-Currently, two official plugins are available:
+Aplicación web construida con **React** y **TypeScript** para explorar el comportamiento de un **Árbol Binario de Búsqueda** de forma visual e interactiva, separando la lógica pura de estructuras de datos y algoritmos de la capa de interfaz.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Objetivo del proyecto
+Desarrollar una aplicación React mantenible y escalable que aplique fundamentos de estructuras de datos, análisis de pasos/comparaciones y buenas prácticas de control de versiones con Git.
 
-## React Compiler
+## Características planificadas
+- Inserción y búsqueda de nodos con registro de comparaciones y pasos.
+- Recorridos clásicos del árbol (*in-order*, *pre-order*, *post-order*).
+- Separación clara entre lógica pura (`src/core`) y componentes de interfaz (`src/components`).
+- Flujo de trabajo en Git con ramas por funcionalidad y *commits* descriptivos.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack tecnológico
+- React + TypeScript
+- Vite
+- Git / GitHub
 
-## Expanding the ESLint configuration
+## Estado actual
+En desarrollo paso a paso (Fase 1: configuración del repositorio y diseño del núcleo del BST).
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 
-```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
